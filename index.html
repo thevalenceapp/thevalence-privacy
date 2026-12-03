@@ -40,10 +40,10 @@
 <main>
   <div class="brand">Valence</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 9, 2026</p>
+  <p class="updated">Last updated: December 3, 2026</p>
 
   <div class="box">
-    <p><strong>In short:</strong> Valence stores your onboarding answers, the events you log about your ex, your readings and your conversations with the coach, on your device and on our server. They are kept until you delete them with <strong>Settings &rarr; Delete my data</strong>, which removes them from our server immediately. Screenshots and voice recordings you send to the coach are kept only on your phone, not on our server; what you say in a voice note is kept as text with your conversation. We don't sell your data and we don't show ads in the app.</p>
+    <p><strong>In short:</strong> Valence stores your onboarding answers, the events you tell the coach about, your readings, your predictions and your conversations with the coach, on your device and on our server. They are kept until you delete them with <strong>Settings &rarr; Delete my data</strong>, which removes them from our server immediately. Only your subscription record stays (no messages or story in it), so purchases and refunds can be handled. Screenshots and voice recordings you send to the coach are kept only on your phone, not on our server; what you say in a voice note is kept as text with your conversation. We don't sell your data and we don't show ads in the app.</p>
   </div>
 
   <h2>1. Who is responsible</h2>
@@ -56,14 +56,17 @@
   <h3>On our server (Google Firebase, Cloud Firestore)</h3>
   <ul>
     <li>The first name you type, if you type one.</li>
-    <li>Your answers to the onboarding questions (who ended it, when you last talked, the last thing your ex did, what you want, how you are doing).</li>
-    <li>The events you log about your ex (the most recent 20), including any note you type and the mood you pick.</li>
-    <li>A summary of your latest reading, your ex's current phase, and the open prediction.</li>
+    <li>Your answers to the onboarding questions (your situation, who ended it, when it ended, when you last talked, the last thing your ex did, what you want, how you are doing).</li>
+    <li>The events you tell the coach about your ex (the most recent 20), including any note and the mood you pick.</li>
+    <li>Your latest reading, today's line about their side, the reply the coach drafted for you, and your ex's current phase.</li>
     <li>Your conversations with the coach: every message you send and every reply. For a voice note, this is the text of what you said in it (not the recording), so the coach remembers it.</li>
-    <li>A short summary the coach writes from your conversations, so it remembers your story.</li>
-    <li>Message drafts you checked in Before you send in an earlier version of the app, and the coach's note on each; Delete my data removes them with the rest.</li>
-    <li>Your subscription status, the start date of your free trial, the app version and when you last used the app.</li>
-    <li>If you allow notifications, a device token used to send the app's reminders.</li>
+    <li>A short summary and a file of the facts you told the coach (for example how it ended), so it remembers your story.</li>
+    <li><strong>The prediction bar</strong> (Valence 3.2.5 and later): the eight parts of your story the coach picks up from what you tell it (who ended it and how, whether they have reached out since, your last real conversation, how long you were together, how they act when things get hard, whether you have written to them or still see their social media, what their days look like now, and what you would do differently), each kept as one short sentence; the predictions written from them (a range of days, the reasons, and what to watch for); and how each prediction turned out (the last 20).</li>
+    <li>If you answer the onboarding questions again, your earlier answers, events, readings and prediction bar are kept with your record as an earlier timeline.</li>
+    <li>Message drafts you checked in Before you send in an earlier version of the app, and the coach's note on each.</li>
+    <li>Your subscription record from the App Store or Google Play, as RevenueCat reports it: status, product, store, the start of your free trial, purchase, renewal, cancellation and expiry dates, the number of renewals, the last price and the reason for a cancellation; and your RevenueCat customer IDs.</li>
+    <li>The app version, when you last used the app, and whether you allowed notifications.</li>
+    <li>If you allow notifications, a device token used to send the app's reminders, and the notifications we schedule for you (their title, text and time).</li>
   </ul>
 
   <h3>On your device</h3>
@@ -81,19 +84,27 @@
   <h2>3. Why we store it</h2>
   <ul>
     <li>So the coach remembers your story between sessions and each reading builds on the ones before it.</li>
-    <li>So we can read how the first days of the app work for people and improve them. Conversations may be read by the developer for that purpose only.</li>
-    <li>To improve the coach, we may review conversations, including with the help of AI tools, without your name attached.</li>
+    <li>The prediction bar's parts are used only to write your predictions and to check how they turned out.</li>
+    <li>Your subscription record is used to give you access to what you paid for and to handle purchases, renewals and refunds.</li>
+    <li>Conversations may be read by the developer, also with the help of AI tools and without your name attached, for these purposes only: to improve the coach, to see how the first days of the app work for people, and to notice misuse of the app.</li>
   </ul>
   <p>We don't sell your data, and we don't use your conversations, notes or readings for advertising.</p>
 
   <h2>4. How long we keep it, and how to delete it</h2>
   <p>Your conversations and readings are kept until you delete them in Settings.</p>
-  <p><strong>Settings &rarr; Delete my data</strong> removes immediately, from our server: your record, your conversations, your logged events and readings, your notification tokens and any scheduled notifications. It also clears them from your device. A record of when your free trial started stays on your device, so the trial can't be used twice.</p>
+  <p><strong>Settings &rarr; Delete my data</strong> (also on the subscription screen) removes immediately, from our server: your name, your onboarding answers, your events and notes, your readings, today's line and the drafted reply, the coach's summary and file, your conversations, the prediction bar, your predictions and their results, earlier timelines, your notification tokens and the notifications not yet sent. It also clears all of this from your device, including the screenshots and voice recordings kept there.</p>
+  <p><strong>What stays after Delete my data:</strong></p>
+  <ul>
+    <li>On our server, a record with no messages and no part of your story in it: your anonymous ID, your subscription record and RevenueCat customer IDs (section 2), and when the data was deleted, from which screen and on which app version. We also keep a log of the subscription events RevenueCat sends us (event type, time and your anonymous ID). We keep these so purchases, renewals and refunds can still be handled and checked. They have no automatic deletion date; to have them removed, email us.</li>
+    <li>Notifications we already sent you stay in our notification log (title, text and time).</li>
+    <li>On your device: when your free trial started (so the trial can't be used twice) and that you accepted the notice about the AI.</li>
+  </ul>
+  <p>Delete my data does not cancel a subscription. Cancel it in your App Store or Google Play subscriptions.</p>
   <p>Deleting the app removes the data on your device but not the data on our server. Use Delete my data before you delete the app, or email us.</p>
   <p>Delete my data does not reach the services listed in section 6 (for example analytics, crash reports, advertising measurement and billing records). To have that data deleted, email <a href="mailto:info@thevalence.app">info@thevalence.app</a> with the subject "Delete my data". We complete these requests within 30 days. Billing records are kept by Apple, Google and RevenueCat under their own retention rules.</p>
 
   <h2>5. How the AI works with your data</h2>
-  <p>Readings and coach replies are written by an AI model. To produce them, your messages, screenshots and voice notes, together with the context the coach needs (your ex's phase, the day count, your onboarding answers, the events and notes you logged, and the coach's summary of your story), are sent through our own relay server (Cloudflare Workers) to Google Gemini. Google processes this data under the <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API Terms</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+  <p>Readings and coach replies are written by an AI model. To produce them, your messages, screenshots and voice notes, together with the context the coach needs (your ex's phase, the day count, your onboarding answers, the events and notes you logged, and the coach's summary of your story), are sent through our own relay server (Cloudflare Workers) to Google Gemini. To fill the prediction bar and write a prediction, your recent messages, the coach's notes and the parts collected so far are sent the same way. Google processes this data under the <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API Terms</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
   <p>The AI's readings are patterns, not certainties, and they are not professional advice. If a message contains words about hurting yourself, the app shows crisis resources instead of coaching.</p>
 
   <h2>6. Services we use</h2>
@@ -132,7 +143,7 @@
   <p>If you are in Turkey, the European Economic Area or the UK, you have the right to:</p>
   <ul>
     <li><strong>Access</strong> your data: most of it is visible in the app, and you can ask us for a copy.</li>
-    <li><strong>Correct</strong> it: you can change your name and last-contact date in Settings, or ask us.</li>
+    <li><strong>Correct</strong> it: you can change your name, breakup date, last-contact date, goal and situation in Settings, or ask us.</li>
     <li><strong>Delete</strong> it: Settings &rarr; Delete my data, and by email for the services in section 6.</li>
     <li><strong>Object</strong> to processing or withdraw consent: stop using the app and delete your data; opt out of advertising tracking as described in section 7.</li>
     <li><strong>Complain</strong> to your data protection authority (in Turkey, the Personal Data Protection Authority, KVKK).</li>
